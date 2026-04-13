@@ -4,14 +4,6 @@ Goal-based autonomous financial agent network on Stellar.
 
 Zerixs lets a user set a capital goal, risk profile, and time horizon, then coordinates a network of paid specialist agents that buy intelligence, sell analysis, and return a transparent financial plan. Payments between agents are handled through x402 on Stellar testnet.
 
-## Quick Judge Links
-
-- Demo video: `ADD_YOUR_VIDEO_LINK`
-- Public repo: `ADD_YOUR_GITHUB_LINK`
-- Frontend app: local demo at `http://localhost:3000`
-- Backend API: local demo at `http://localhost:3001`
-- Stellar proof: see [Stellar Testnet Interaction](#stellar-testnet-interaction)
-
 ## Submission Snapshot
 
 - Track fit: agents that `buy`, `sell`, `coordinate`, and `earn`
@@ -261,4 +253,4 @@ Do not commit real secrets.
 
 ## License
 
-Add your license here if you want one included in the repo.
+This project was built for a hackathon and is provided as-is for demonstration purposes.
